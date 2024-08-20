@@ -5,3 +5,5 @@
 ![image](https://github.com/user-attachments/assets/dbe8bc89-f456-475b-bcb4-53a091e2fdcb)
 
 # Events Page
+![image](https://github.com/user-attachments/assets/e13aa361-8ef7-4aff-8baf-99766d0eb214)
+
