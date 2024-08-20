@@ -174,23 +174,45 @@
 ### Edit Posts
 
 * As a logged in user and authorized user, I want to edit my posts.
-  * While on `/profiles/id/posts/edit`:
+  * While on `/profiles/id/posts/id/edit`:
     * I can edit my posts and change my posts' details.
       * So that I can provide the correct and updated information of my profile.
 
 ### Delete Posts
 
 * As a logged in user and authorized user, I want to edit my posts.
-  * While on `/profiles/id/posts/edit`:
+  * While on `/profiles/id/posts/id`:
     * I can edit my posts and change my posts' details.
       * So that I can provide the correct and updated information of my profile.
 
 ## Comments
 
 ### View Comments
+
+* As a logged in user and authorized user, I want to view my comments and anyone else's comments on my posts that I am friends with.
+  * While on `/profiles/id/posts/id`:
+    * I can see the comments.
+
 ### Create Comments
+
+* As a logged in user and authorized user, I want to create a comment.
+  * While on `/profiles/id/posts/id/comments/new`:
+    * I can create a comment on a post.
+      * So that others can easily communicate with others.
+
 ### Edit Comments
+
+* As a logged in user and authorized user, I want to edit a comment.
+  * While on `/profiles/id/posts/id/comments/id/edit`:
+    * I can edit my comment on a post.
+      * So that I can correct my mistake.
+
 ### Delete Comments
+
+* As a logged in user and authorized user, I want to delete a comment.
+  * While on `/profiles/id/posts/id/comments`:
+    * I can delete my comment on a post.
+      * So that I can correct my mistake.
 
 ## Bonus: Search
 
