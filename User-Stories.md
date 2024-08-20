@@ -38,15 +38,40 @@
 
 ## Groups
 
+### View Groups
+### Create Groups
+### Edit Groups
+### Delete Groups
+
 ## Events
+### View Events
+### Create Events
+### Edit Events
+### Delete Events
 
 ## Venues
+### View Venues
+### Create Venues
+### Edit Venues
+### Delete Venues
 
 ## Profile
+### View Profile
+### Create Profile
+### Edit Profile
+### Delete Profile
 
 ## Posts
+### View Posts
+### Create Posts
+### Edit Posts
+### Delete Posts
 
 ## Comments
+### View Comments
+### Create Comments
+### Edit Comments
+### Delete Comments
 
 ## Bonus: Search
 
