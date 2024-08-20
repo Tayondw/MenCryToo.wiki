@@ -39,34 +39,62 @@
 ## Groups
 
 ### View Groups
+
 * As a user, I want to view all groups that are a part of the site.
   * While on `/groups`:
     * I can see all the groups.
       * So that I can find a group that aligns well with me. 
 
 ### Create Groups
+
 * As a logged in user and authorized user, I want to create a group.
   * While on `/groups/new:
     * I can create a group and provide it with group details.
       * So that I can easily connect with others who would like to be apart of this group.
 
 ### Edit Groups
+
 * As a logged in user and authorized user, I want to edit a group.
   * While on `/groups/id/edit:
     * I can edit a group and change the group details.
       * So that I can provide the correct and updated information of the group.
 
 ### Delete Groups
-* As a logged in user and authorized user, I want to edit a group.
+
+* As a logged in user and authorized user, I want to delete a group.
   * While on `/groups/id:
     * I can delete a group that is no longer active.
       * So that another user does not join a dead group and continues to feel alone.
 
 ## Events
+
 ### View Events
+
+* As a user, I want to view all events that each group has.
+  * While on `/events`:
+    * I can see all the events.
+      * So that I can attend an event where I can connect with alike men.
+
 ### Create Events
+
+* As a logged in user and authorized user, I want to create an event.
+  * While on `/groups/groupId/events/new:
+    * I can create an event and provide it with event details.
+      * So that others can easily connect with users who would like to attend this event.
+
 ### Edit Events
+
+* As a logged in user and authorized user, I want to edit an event.
+  * While on `/events/id/edit:
+    * I can edit event and change the event details.
+      * So that I can provide the correct and updated information of the event.
+
 ### Delete Events
+
+* As a logged in user and authorized user, I want to delete an event.
+  * While on `/events/id:
+    * I can delete an event that will no longer taking place.
+      * So that another user does not join a dead event.
 
 ## Venues
 ### View Venues
