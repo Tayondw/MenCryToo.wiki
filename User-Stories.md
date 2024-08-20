@@ -107,7 +107,7 @@
 
 ### Create Venues
 
-* As a logged in user and authorized user, I want to create an event.
+* As a logged in user and authorized user, I want to create a venue.
   * While on `/groups/groupId/venue/new`:
     * I can create a venue and provide it with venue details.
       * So that others can easily locate a venue closer to them or more convenient for them.
@@ -131,7 +131,7 @@
 ### View Profile
 
 * As a logged in user and authorized user, I want to view my profile.
-  * While on `/profiles`:
+  * While on `/profiles/id`:
     * I can see everything on my profile.
       * So that I can know who I am and other will know who I am.
 
@@ -152,17 +152,41 @@
 ### Delete Profile
 
 * As a logged in user and authorized user, I want to delete my profile.
-  * While on `/profile`:
+  * While on `/profiles/id`:
     * I can delete my profile if it is no longer active.
       * So that another user does not locate me and befriend an inactive user.
 
 ## Posts
+
 ### View Posts
+
+* As a logged in user and authorized user, I want to view my posts and anyone else posts I am friends with.
+  * While on `/profiles/id`:
+    * I can see all my posts.
+
 ### Create Posts
+
+* As a logged in user and authorized user, I want to create a post.
+  * While on `/profiles/id/posts/new`:
+    * I can create a post.
+      * So that others can easily communicate on my page and display who I am.
+
 ### Edit Posts
+
+* As a logged in user and authorized user, I want to edit my posts.
+  * While on `/profiles/id/posts/edit`:
+    * I can edit my posts and change my posts' details.
+      * So that I can provide the correct and updated information of my profile.
+
 ### Delete Posts
 
+* As a logged in user and authorized user, I want to edit my posts.
+  * While on `/profiles/id/posts/edit`:
+    * I can edit my posts and change my posts' details.
+      * So that I can provide the correct and updated information of my profile.
+
 ## Comments
+
 ### View Comments
 ### Create Comments
 ### Edit Comments
@@ -170,8 +194,28 @@
 
 ## Bonus: Search
 
+* As a user, I want to search for groups and events.
+  * While on any page of the site:
+    * I can search for groups and events.
+      * So that I can easily and quickly connect with others.
+
 ## Bonus: Partnership
+
+* As a user, I want to request to become a partner to help prevent suicide.
+  * While on `/get-involved`:
+    * I can see details about the partnerships and submit my request to become a partner.
+      * So that I can provide assistance to those in need.
 
 ## Bonus: Chat
 
+* As a user, I want to chat with all my friends and other users via IM.
+  * While on any page of the site:
+    * I can chat with friends and other users who share the same tag as me.
+      * So that I can easily and quickly connect with others.
+
 ## Bonus: Mental Health Inspection
+
+* As a user, I want to take an assessment/ inspection on my mental health and receive back a score and info card letting me know what I have and what resources are available to me.
+  * While on `/explore-topics/inspection`:
+    * I can take the inspection and determine my state of mental health.
+      * So that I can take better care of myself.
