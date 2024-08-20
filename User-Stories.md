@@ -97,16 +97,64 @@
       * So that another user does not join a dead event.
 
 ## Venues
+
 ### View Venues
+
+* As a user, I want to view all venues that each group has.
+  * While on `/groups/groupId/venues`:
+    * I can see all the venues of a group.
+      * So that I can see which group is located near me.
+
 ### Create Venues
+
+* As a logged in user and authorized user, I want to create an event.
+  * While on `/groups/groupId/venue/new`:
+    * I can create a venue and provide it with venue details.
+      * So that others can easily locate a venue closer to them or more convenient for them.
+
 ### Edit Venues
+
+* As a logged in user and authorized user, I want to edit a venue.
+  * While on `/venues/id/edit`:
+    * I can edit a venue and change the venue details.
+      * So that I can provide the correct and updated information of the venue.
+
 ### Delete Venues
 
+* As a logged in user and authorized user, I want to delete a venue.
+  * While on `/venues/id`:
+    * I can delete a venue that is no longer occupied.
+      * So that another user does not locate an inactive venue.
+
 ## Profile
+
 ### View Profile
+
+* As a logged in user and authorized user, I want to view my profile.
+  * While on `/profiles`:
+    * I can see everything on my profile.
+      * So that I can know who I am and other will know who I am.
+
 ### Create Profile
+
+* As a logged in user, I want to create my profile.
+  * While on `/profiles/new`:
+    * I can create a profile and provide it with details about myself.
+      * So that others can relate to me and connect with me.
+
 ### Edit Profile
+
+* As a logged in user and authorized user, I want to edit my profile.
+  * While on `/profiles/id/edit`:
+    * I can edit my profile and change my profile details.
+      * So that I can provide the correct and updated information of my profile.
+
 ### Delete Profile
+
+* As a logged in user and authorized user, I want to delete my profile.
+  * While on `/profile`:
+    * I can delete my profile if it is no longer active.
+      * So that another user does not locate me and befriend an inactive user.
 
 ## Posts
 ### View Posts
