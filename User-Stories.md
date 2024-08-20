@@ -39,9 +39,28 @@
 ## Groups
 
 ### View Groups
+* As a user, I want to view all groups that are a part of the site.
+  * While on `/groups`:
+    * I can see all the groups.
+      * So that I can find a group that aligns well with me. 
+
 ### Create Groups
+* As a logged in user and authorized user, I want to create a group.
+  * While on `/groups/new:
+    * I can create a group and provide it with group details.
+      * So that I can easily connect with others who would like to be apart of this group.
+
 ### Edit Groups
+* As a logged in user and authorized user, I want to edit a group.
+  * While on `/groups/id/edit:
+    * I can edit a group and change the group details.
+      * So that I can provide the correct and updated information of the group.
+
 ### Delete Groups
+* As a logged in user and authorized user, I want to edit a group.
+  * While on `/groups/id:
+    * I can delete a group that is no longer active.
+      * So that another user does not join a dead group and continues to feel alone.
 
 ## Events
 ### View Events
