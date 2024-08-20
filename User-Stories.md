@@ -78,3 +78,5 @@
 ## Bonus: Partnership
 
 ## Bonus: Chat
+
+## Bonus: Mental Health Inspection
