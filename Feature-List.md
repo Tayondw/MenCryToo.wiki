@@ -13,6 +13,7 @@
 - Users should be able to delete a event (only group organizer)
 
 ## Venues 
+- Users should be able to view all the venues of their group or events they have attended
 - Users should be able to create a venue for a group or event (only if group organizer)
 - Users should be able to update a venue for a group or event (only group organizer)
 - Users should be able to delete a venue for a group or event (only group organizer)
