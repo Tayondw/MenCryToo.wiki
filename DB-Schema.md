@@ -1,5 +1,5 @@
 # Database Schema
-![DB_SCEHMA](https://github.com/user-attachments/assets/b6410f8e-b349-4da5-ba7f-47f0b56ee7fc)
+![DB_SCEHMA](https://github.com/user-attachments/assets/b36b9752-c364-4d37-a40e-7703dfb7b9bd)
 
 ## Users
 
